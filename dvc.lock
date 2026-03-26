@@ -30,5 +30,5 @@ stages:
     outs:
     - path: models/user_similarity.pkl
       hash: md5
-      md5: f97affced7ffd86ab91ff4ec9076e71d
-      size: 384670
+      md5: 2e09c1a2029dff8b095052f68b8e6c9b
+      size: 384456
