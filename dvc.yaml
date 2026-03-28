@@ -2,13 +2,11 @@ stages:
   load:
     cmd: python -m src.ingest
     deps:
-    - data/raw/ratings.csv
-    - src/ingest.py
-    - src/config.py
+      - data/raw/ratings.csv
+      - src/ingest.py
+      - src/config.py
     outs:
-    outs:
-    - data/processed/ratings_clean.csv    
+      - data/processed/ratings_clean.csv
     metrics:
-    - evaluations/validation_report.json:
-        cache: false
-
+      - evaluations/validation_report.json:
+          cache: false
