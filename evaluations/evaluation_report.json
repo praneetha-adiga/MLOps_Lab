@@ -1,0 +1,124 @@
+{
+  "metadata": {
+    "model_type": "KNNRecommendation",
+    "hyperparameters": {
+      "k": 5,
+      "use_similarity_weights": false,
+      "default_rating": 3.0
+    },
+    "training": {
+      "n_train_samples": 992,
+      "n_val_samples": 249,
+      "split_ratio": 0.8
+    },
+    "evaluation": {
+      "rmse": 0.9481729258708198,
+      "mae": 0.7661406912888492,
+      "dataset": "MovieLens (subset)"
+    },
+    "feature_store": "models/rating_features.pkl",
+    "ratings_source": "data/processed/ratings_clean.csv"
+  },
+  "test_set": {
+    "n_samples": 1241,
+    "date": "2026-04-17T08:30:09.905898"
+  },
+  "rating_prediction": {
+    "rmse": 0.9965232801561131,
+    "mae": 0.7980400436898544,
+    "median_error": 0.675536229578598,
+    "mean_error": 0.7980400436898544,
+    "std_error": 0.5968171718043929,
+    "min_error": 0.0,
+    "max_error": 3.3466550388706287,
+    "percentiles": {
+      "p25": 0.3124023489374199,
+      "p50": 0.675536229578598,
+      "p75": 1.1312758154609457,
+      "p90": 1.6820581531088044,
+      "p95": 1.993122822399772
+    },
+    "n_samples": 1241
+  },
+  "coverage": {
+    "coverage_ratio": 1.0,
+    "n_recommended": 100,
+    "n_total": 100,
+    "recommendation_threshold": 0.5
+  },
+  "sparsity": {
+    "n_users": 189,
+    "n_movies": 100,
+    "n_ratings": 1241,
+    "max_possible": 18900,
+    "density": 0.06566137566137566,
+    "sparsity": 0.9343386243386244,
+    "ratings_per_user": {
+      "mean": 6.5661375661375665,
+      "median": 7.0,
+      "min": 1,
+      "max": 13
+    },
+    "ratings_per_movie": {
+      "mean": 12.41,
+      "median": 12.0,
+      "min": 6,
+      "max": 20
+    }
+  },
+  "error_distribution": {
+    "mean_error": 0.7980400436898544,
+    "std_error": 0.5968171718043929,
+    "min_error": 0.0,
+    "max_error": 3.3466550388706287,
+    "distribution": {
+      "error_0.0_0.5": {
+        "count": 472,
+        "percentage": 38.03384367445609
+      },
+      "error_0.5_1.0": {
+        "count": 381,
+        "percentage": 30.701047542304593
+      },
+      "error_1.0_1.5": {
+        "count": 217,
+        "percentage": 17.485898468976632
+      },
+      "error_1.5_2.0": {
+        "count": 109,
+        "percentage": 8.78323932312651
+      },
+      "error_2.0_5.0": {
+        "count": 62,
+        "percentage": 4.995970991136181
+      }
+    }
+  },
+  "baselines": {
+    "always_mean": {
+      "value": 3.4428702092484147,
+      "rmse": 0.92374784749339
+    },
+    "always_median": {
+      "value": 3.446095150994261,
+      "rmse": 0.9237534768529618
+    },
+    "always_neutral": {
+      "value": 3.0,
+      "rmse": 1.0244237931580886
+    },
+    "best_baseline_rmse": 0.92374784749339
+  },
+  "by_engagement": {
+    "low": {
+      "n_samples": 230,
+      "mae": 0.7772978784423629,
+      "mean_engagement": 4.173913043478261
+    },
+    "medium": {
+      "n_samples": 1011,
+      "mae": 0.8027588349924488,
+      "mean_engagement": 8.368941641938674
+    }
+  }
+}

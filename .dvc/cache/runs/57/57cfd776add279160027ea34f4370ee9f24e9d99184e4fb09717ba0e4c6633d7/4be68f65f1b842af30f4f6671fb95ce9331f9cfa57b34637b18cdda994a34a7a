@@ -1,0 +1,24 @@
+cmd: python -m src.ingest
+deps:
+- path: data/raw/ratings.csv
+  hash: md5
+  md5: 31522e859f86e8d6f3ff409949f66f79
+  size: 68037
+- path: src/config.py
+  hash: md5
+  md5: 7547d03199368609967c92d4a7bff392
+  size: 1283
+  isexec: true
+- path: src/ingest.py
+  hash: md5
+  md5: 9acd54760d0eb2688c7b0237e3bab00a
+  size: 8652
+outs:
+- path: data/processed/ratings_clean.csv
+  hash: md5
+  md5: 3934f89469a85d8fdb4344b50a12eabe
+  size: 42388
+- path: evaluations/validation_report.json
+  hash: md5
+  md5: 92eb3d7a7f3f259ae550cf2c1907ecc3
+  size: 122

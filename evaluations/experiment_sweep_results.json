@@ -1,0 +1,42 @@
+{
+  "3": {
+    "rmse": 0.5519246600899925,
+    "mae": 0.40735554589464745,
+    "coverage": 1.0,
+    "training_time": 0.04927659034729004,
+    "run_id": "50fc92fa82c2405eb3e5269a36e361bf",
+    "model_path": "models/knn_k3.pkl"
+  },
+  "5": {
+    "rmse": 0.5665497802722138,
+    "mae": 0.416133577339321,
+    "coverage": 1.0,
+    "training_time": 0.022202014923095703,
+    "run_id": "61078e144a4f4250a8a3bd2306e014d8",
+    "model_path": "models/knn_k5.pkl"
+  },
+  "10": {
+    "rmse": 0.5318230673016187,
+    "mae": 0.3858913035428902,
+    "coverage": 1.0,
+    "training_time": 0.016188621520996094,
+    "run_id": "f509821f96af4aaaa05c9c12d99dbad5",
+    "model_path": "models/knn_k10.pkl"
+  },
+  "15": {
+    "rmse": 0.5200348530038684,
+    "mae": 0.38000568722529876,
+    "coverage": 1.0,
+    "training_time": 0.01360940933227539,
+    "run_id": "8137d8b204314d1cb4c91dcbca692664",
+    "model_path": "models/knn_k15.pkl"
+  },
+  "20": {
+    "rmse": 0.520698194985577,
+    "mae": 0.3719374149359056,
+    "coverage": 1.0,
+    "training_time": 0.015374422073364258,
+    "run_id": "30b344a271d34745b20c779833aaa998",
+    "model_path": "models/knn_k20.pkl"
+  }
+}
